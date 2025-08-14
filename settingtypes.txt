@@ -1,0 +1,5 @@
+pos_hud.enable_chat (Enable chat position) bool false
+pos_hud.chat_interval (Chat interval) float 1 0.1 60
+pos_hud.hud_interval (HUD update interval) float 0.2 0.05 5
+pos_hud.decimals (Decimals in HUD) int 1 0 3
+pos_hud.hud_position (HUD position x,y) string 0.02,0.02
